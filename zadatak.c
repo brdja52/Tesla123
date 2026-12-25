@@ -3,5 +3,6 @@ int main()
 {
 
 printf("Dobro dosli \n");
-return 0;
+printf("Dobro dosli \n");
+printf("Dobro dosli \n");
 }
